@@ -176,6 +176,7 @@ function defs() {
   <linearGradient id="woodg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#4a3020"/><stop offset="1" stop-color="#1c120b"/></linearGradient>
   <linearGradient id="night" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070b18"/><stop offset=".6" stop-color="#16213f"/><stop offset="1" stop-color="#26335a"/></linearGradient>
   <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a0f22"/><stop offset=".55" stop-color="#2a2f55"/><stop offset=".85" stop-color="#6b4a5e"/><stop offset="1" stop-color="#b0705a"/></linearGradient>
+  <linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a55"/><stop offset=".45" stop-color="#7a5a8a"/><stop offset=".8" stop-color="#e89a6a"/><stop offset="1" stop-color="#f4c08a"/></linearGradient>
   <radialGradient id="vig" cx=".5" cy=".45" r=".75"><stop offset=".55" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".75"/></radialGradient>
   <radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffcf6b" stop-opacity=".9"/><stop offset="1" stop-color="#ffcf6b" stop-opacity="0"/></radialGradient>
   <radialGradient id="alarmg" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ff2a2a" stop-opacity=".85"/><stop offset="1" stop-color="#ff2a2a" stop-opacity="0"/></radialGradient>
@@ -214,3 +215,14 @@ function frame(t, body, overlay = '') {
   <rect width="${W}" height="${H}" fill="url(#vig)"/></svg>`;
 }
 function lineAt(TL, i) { return TL.lines[i]; }
+
+// footprints (shared)
+function bootprints(x0, y0, x1, y1, n, k = 1, col = '#8fa3c4') {
+  let s = '';
+  for (let i = 0; i < n * k; i++) {
+    const f = i / n, x = lerp(x0, x1, f) + (i % 2 ? 22 : -22), y = lerp(y0, y1, f), sc = lerp(1.2, .55, f);
+    const a = Math.atan2(y1 - y0, x1 - x0) * 180 / Math.PI + 90;
+    s += `<g transform="translate(${x} ${y}) rotate(${a}) scale(${sc})"><ellipse cx="0" cy="-12" rx="14" ry="22" fill="${col}" opacity=".8"/><ellipse cx="0" cy="22" rx="11" ry="12" fill="${col}" opacity=".8"/></g>`;
+  }
+  return s;
+}
