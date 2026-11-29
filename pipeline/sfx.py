@@ -94,3 +94,13 @@ def projector(d=4.0):
     x += lp(R.standard_normal(n), 500) * .15
     fade = np.clip(t / .3, 0, 1) * np.clip((d - t) / .4, 0, 1)
     return norm(x * fade, .4)
+
+def bark():
+    t = t_(.32); n = len(t); f = 420 * np.exp(-t * 3) + 180
+    ph = 2 * np.pi * np.cumsum(f) / SR
+    x = (np.sin(ph) + .5 * np.sin(2 * ph) + .3 * np.sin(3 * ph)) * (1 + .6 * R.standard_normal(n))
+    x = bp(x, 250, 2200) * env(n, .004, .09)
+    return norm(x, .85)
+def wind(d):
+    t = t_(d); x = lp(R.standard_normal(len(t)), 500) * (.6 + .4 * np.sin(2 * np.pi * t / 5)) 
+    return norm(x * np.clip(t / 1.0, 0, 1) * np.clip((d - t) / 1.0, 0, 1), .35)

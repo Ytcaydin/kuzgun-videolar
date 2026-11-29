@@ -41,11 +41,14 @@ def word_times(words, spans):
         GR.append((sa,sb))
     return W
 
-def build(fn, lines, out, lead=0.2, gap=0.42, inner=0.28, tail=1.8, extra_gap=None, rec_order=None):
+def build(fn, lines, out, lead=0.2, gap=0.42, inner=0.28, tail=1.8, extra_gap=None, rec_order=None, manual_segs=None, tempo=None):
+    global TEMPO
+    TEMPO=tempo or 1.0
     S,_=segs(fn); S=[s for s in S if s[1]-s[0]>0.1]
     NUC=nuclei(fn)
     order=rec_order or list(range(len(lines)))
-    grec=align(S,[lines[i]['text'] for i in order])
+    if manual_segs: grec=[(S[a-1][0],S[b-1][1]) for a,b in manual_segs]
+    else: grec=align(S,[lines[i]['text'] for i in order])
     groups=[None]*len(lines)
     for k,i in enumerate(order): groups[i]=grec[k]
     raw=subprocess.check_output(['ffmpeg','-nostdin','-v','error','-i',fn,'-af',f'atempo={TEMPO}','-ac','1','-ar',str(SR),'-f','f32le','-'])
