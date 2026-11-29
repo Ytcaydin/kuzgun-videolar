@@ -1,5 +1,5 @@
-# Dosya #16 "Biga Dosyası" — iki bölüm (Biga, Çanakkale)
-Yayın: Bölüm 1 vaka Cuma 4 Aralık · çözüm Cmt 5 Aralık · Bölüm 2 vaka Pzt 7 Aralık · çözüm Salı 8 Aralık (hepsi 19:30)
+# Dosya #17 "Biga Dosyası" — iki bölüm (Biga, Çanakkale)
+Yayın: Bölüm 1 vaka Pzt 7 Aralık · çözüm Salı 8 Aralık · Bölüm 2 vaka Çar 9 Aralık · çözüm Per 10 Aralık (hepsi 19:30)
 Bölüm 1 cevap: 1 Cengiz (defteri yakan). İpucu: Mert kendi mirasını yakmaz, Bülent tarifi saklar, yakmaz; GÖRSEL: Cengiz'in beyaz gömleğinin sağ kolunda mangal isi. Kasa şifresi tabeladaki kuruluş yılı (1964) → herkes tahmin edebilirdi.
 Bölüm 2 cevap: 3 Hilmi Usta (gerçek tarifi saklayan; boş defteri kasaya kendisi koydu, oğlunu sınadı). İpuçları: küldeki kâğıtlar bembeyaz (60 yıllık defter sararırdı) — Bölüm 1'de de görsel olarak görünür; defter yokken köfteler aynı lezzette.
 

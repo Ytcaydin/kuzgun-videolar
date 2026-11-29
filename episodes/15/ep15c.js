@@ -110,7 +110,7 @@ S.push({ a: cut(6), b: TL.duration, draw: (t) => {
   s += `<g transform="translate(540 760) scale(1.2)">${kuzgun(t, { speaking: speaking(7, t) })}</g>`;
   s += `<g opacity="${prog(t, t0, t0 + .3)}">${txt(W / 2, 1300, 'DOSYA KAPANDI', { size: 84, fill: C.cream, stroke: '#0b1222', sw: 10 })}${txt(W / 2, 1360, 'DOĞRU BİLENLER YORUMLARDA', { size: 38, fill: C.gold, ls: 1 })}</g>`;
   const tn = L[7].start;
-  if (t > tn - .1) { const k = ease.out(prog(t, tn - .1, tn + .25)); s += `<g opacity="${k}">${txt(W / 2, 1500, 'DOSYA #16 · BİGA', { size: 72, fill: C.red })}${txt(W / 2, 1570, 'YARIN · 19:30', { size: 46, fill: C.cream, ls: 2 })}</g>`; }
+  if (t > tn - .1) { const k = ease.out(prog(t, tn - .1, tn + .25)); s += `<g opacity="${k}">${txt(W / 2, 1500, 'DOSYA #16', { size: 78, fill: C.red })}${txt(W / 2, 1570, 'YARIN · 19:30', { size: 46, fill: C.cream, ls: 2 })}</g>`; }
   return s;
 } });
 

@@ -226,3 +226,18 @@ function bootprints(x0, y0, x1, y1, n, k = 1, col = '#8fa3c4') {
   }
   return s;
 }
+
+// snow (shared)
+function snowfall(t, seed = 2, n = 70, op = .8, speed = 60) {
+  const r = rng(seed); let s = '';
+  for (let i = 0; i < n; i++) {
+    const x0 = r() * W, y0 = r() * H, sz = 2 + r() * 5, sp = speed * (.5 + r());
+    const x = x0 + Math.sin(t * .8 + i) * 25, y = ((y0 + t * sp) % H + H) % H;
+    s += `<circle cx="${x}" cy="${y}" r="${sz}" fill="#fff" opacity="${op * (.4 + r() * .6)}"/>`;
+  }
+  return s;
+}
+function snowHills(y0, col = '#dfe8f5', shade = '#b9c7dd') {
+  return `<path d="M0 ${y0} Q270 ${y0 - 70} 540 ${y0 - 20} T1080 ${y0 - 40} V1920 H0Z" fill="${shade}"/>
+    <path d="M0 ${y0 + 60} Q300 ${y0 - 10} 620 ${y0 + 50} T1080 ${y0 + 30} V1920 H0Z" fill="${col}"/>`;
+}
