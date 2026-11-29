@@ -21,7 +21,7 @@ Kuzgun: Mert kendi mirasını yakmaz. Bülent tarifi yakmaz, saklar. Yakmakla ka
 Kuzgun: Bir de Cengiz'in beyaz gömleğine bak: sağ kolunda mangal isi.
 Cengiz: Evet, yaktım! Ama... defteri açtığımda sayfalar bomboştu. Tek satır tarif yoktu!
 Kuzgun: Defteri yakan Cengiz. Peki altmış yıllık tarif nerede?
-Kuzgun: İkinci bölüm pazartesi akşam on dokuz otuzda.
+Kuzgun: İkinci bölüm yarın akşam on dokuz otuzda.
 
 ## Bölüm 2 · Vaka
 Kuzgun: Biga Dosyası, ikinci bölüm. Yanan defter boştu. Gerçek tarif nerede?
